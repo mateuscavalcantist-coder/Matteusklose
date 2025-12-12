@@ -1,0 +1,12 @@
+{
+  "name": "botfluxo-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo 'Build skip \u2014 dist already included'",
+    "start": "serve -s dist"
+  },
+  "devDependencies": {},
+  "dependencies": {
+    "serve": "14.2.1"
+  }
+}
